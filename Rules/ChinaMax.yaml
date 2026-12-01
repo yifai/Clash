@@ -1,4 +1,4 @@
-# NAME: ChinaMax 部分个人收集，blackmatrix7
+# NAME: ChinaMax 部分个人收集，blackmatrix7,新规则在236行添加
 payload:
   - DOMAIN-SUFFIX,authy.com
   - DOMAIN-SUFFIX,aliapp.org
@@ -157,7 +157,6 @@ payload:
   - DOMAIN-SUFFIX,szsti.org
   - DOMAIN-SUFFIX,ybypark.com
   - DOMAIN-SUFFIX,youzhanjia.com
-  
   #########----------#######
   - DOMAIN-SUFFIX,discfan.net
   - DOMAIN-SUFFIX,discfan.xyz
@@ -234,6 +233,9 @@ payload:
   - DOMAIN-SUFFIX,steamcontent.com
   - DOMAIN-SUFFIX,steamserver.net
   #- DOMAIN-SUFFIX,steamusercontent.com
+  - DOMAIN-SUFFIX,lgdg.cc
+  - DOMAIN-SUFFIX,bspapp.com
+  - DOMAIN-SUFFIX,szlg.com
   
   # AUTHOR: blackmatrix7
   # REPO: https://gitlab.com/blackmatrix7/ios_rule_script
@@ -363,10 +365,6 @@ payload:
   - DOMAIN,fash1043.cloudycdn.services
   - DOMAIN,file.hhtv.cc
   - DOMAIN,file.mb.leshantv.net
-  - DOMAIN,fm901.cityfm.tw
-  - DOMAIN,fm929.cityfm.tw
-  - DOMAIN,fm971.cityfm.tw
-  - DOMAIN,fm983.cityfm.tw
   - DOMAIN,gayotv.net
   - DOMAIN,gpb-hls.streamguys1.com
   - DOMAIN,hb2stream1.baoxinwen.com
@@ -462,7 +460,6 @@ payload:
   - DOMAIN,stream.nbbltv.com
   - DOMAIN,stream.rcs.revma.com
   - DOMAIN,stream.slave.jxtvnet.tv
-  - DOMAIN,stream.superfm99-1.com.tw
   - DOMAIN,stream.sxsztv.com
   - DOMAIN,stream.wbez.org
   - DOMAIN,stream.xctv.news
@@ -491,7 +488,6 @@ payload:
   - DOMAIN,wosu.streamguys1.com
   - DOMAIN,wowza-stream.wbur.org
   - DOMAIN,wowza.montevideo.com.uy
-  - DOMAIN,wowza.ner.gov.tw
   - DOMAIN,wpc.124ce.sigmacdn.net
   - DOMAIN,wuwm.streamguys1.com
   - DOMAIN,www.cbsnews.com
@@ -1783,11 +1779,6 @@ payload:
   - DOMAIN-SUFFIX,alibabacapital.com
   - DOMAIN-SUFFIX,alibabacloud.co.in
   - DOMAIN-SUFFIX,alibabacloud.com
-  - DOMAIN-SUFFIX,alibabacloud.com.au
-  - DOMAIN-SUFFIX,alibabacloud.com.hk
-  - DOMAIN-SUFFIX,alibabacloud.com.my
-  - DOMAIN-SUFFIX,alibabacloud.com.sg
-  - DOMAIN-SUFFIX,alibabacloud.com.tw
   - DOMAIN-SUFFIX,alibabacorp.com
   - DOMAIN-SUFFIX,alibabadns.com
   - DOMAIN-SUFFIX,alibabadoctor.com
@@ -2278,7 +2269,6 @@ payload:
   - DOMAIN-SUFFIX,cryuantafund.com
   - DOMAIN-SUFFIX,csair.com
   - DOMAIN-SUFFIX,csc108.com
-  - DOMAIN-SUFFIX,csci.hk
   - DOMAIN-SUFFIX,csdn.com
   - DOMAIN-SUFFIX,csdn.net
   - DOMAIN-SUFFIX,csfounder.com
@@ -2289,7 +2279,6 @@ payload:
   - DOMAIN-SUFFIX,csxbank.com
   - DOMAIN-SUFFIX,ctexcel.ca
   - DOMAIN-SUFFIX,ctexcel.com
-  - DOMAIN-SUFFIX,ctexcel.com.hk
   - DOMAIN-SUFFIX,ctexcel.fr
   - DOMAIN-SUFFIX,ctexcel.us
   - DOMAIN-SUFFIX,ctfile.com
@@ -2297,14 +2286,8 @@ payload:
   - DOMAIN-SUFFIX,ctiforum.com
   - DOMAIN-SUFFIX,ctoutiao.com
   - DOMAIN-SUFFIX,ctrip.co.id
-  - DOMAIN-SUFFIX,ctrip.co.kr
-  - DOMAIN-SUFFIX,ctrip.co.th
-  - DOMAIN-SUFFIX,ctrip.com
-  - DOMAIN-SUFFIX,ctrip.com.hk
-  - DOMAIN-SUFFIX,ctrip.my
-  - DOMAIN-SUFFIX,ctrip.sg
+  - DOMAIN-SUFFIX,ctrip.com 
   - DOMAIN-SUFFIX,ctripbiz.com
-  - DOMAIN-SUFFIX,ctripbuy.hk
   - DOMAIN-SUFFIX,ctripteam.com
   - DOMAIN-SUFFIX,ctsbw.com
   - DOMAIN-SUFFIX,ctsec.com
@@ -2745,8 +2728,6 @@ payload:
   - DOMAIN-SUFFIX,heytea-co.com
   - DOMAIN-SUFFIX,heytea.com
   - DOMAIN-SUFFIX,hftfund.com
-  - DOMAIN-SUFFIX,hhtravel.com
-  - DOMAIN-SUFFIX,hhtravel.com.tw
   - DOMAIN-SUFFIX,hiascend.com
   - DOMAIN-SUFFIX,hichina.com
   - DOMAIN-SUFFIX,hiclc.com
@@ -14948,7 +14929,6 @@ payload:
   - DOMAIN-SUFFIX,airmb.com
   - DOMAIN-SUFFIX,airmobyte.com
   - DOMAIN-SUFFIX,airnut.com
-  - DOMAIN-SUFFIX,airoha.com.tw
   - DOMAIN-SUFFIX,airpipetech.com
   - DOMAIN-SUFFIX,airpointshop.com
   - DOMAIN-SUFFIX,airportcip.com
@@ -15156,7 +15136,6 @@ payload:
   - DOMAIN-SUFFIX,ajxhgy.com
   - DOMAIN-SUFFIX,ak-medical.net
   - DOMAIN-SUFFIX,ak.cc
-  - DOMAIN-SUFFIX,ak0.tw
   - DOMAIN-SUFFIX,ak005.com
   - DOMAIN-SUFFIX,ak1ak1.com
   - DOMAIN-SUFFIX,ak47ids.com
@@ -17973,8 +17952,6 @@ payload:
   - DOMAIN-SUFFIX,bank-139.com
   - DOMAIN-SUFFIX,bank-of-tianjin.com
   - DOMAIN-SUFFIX,bankalliance.net
-  - DOMAIN-SUFFIX,bankcomm.com.mo
-  - DOMAIN-SUFFIX,bankcomm.com.tw
   - DOMAIN-SUFFIX,bankcz.com
   - DOMAIN-SUFFIX,bankgz.com
   - DOMAIN-SUFFIX,bankhr.com
@@ -26466,7 +26443,6 @@ payload:
   - DOMAIN-SUFFIX,cmcrcw.com
   - DOMAIN-SUFFIX,cmct22.com
   - DOMAIN-SUFFIX,cmctea.net
-  - DOMAIN-SUFFIX,cmd.tw
   - DOMAIN-SUFFIX,cmd5.com
   - DOMAIN-SUFFIX,cmd5.la
   - DOMAIN-SUFFIX,cmd5.org
@@ -31153,7 +31129,6 @@ payload:
   - DOMAIN-SUFFIX,demo8.com
   - DOMAIN-SUFFIX,demodashi.com
   - DOMAIN-SUFFIX,demogic.com
-  - DOMAIN-SUFFIX,demon.tw
   - DOMAIN-SUFFIX,demonlee.tech
   - DOMAIN-SUFFIX,demososo.com
   - DOMAIN-SUFFIX,denachina.com
@@ -37127,10 +37102,6 @@ payload:
   - DOMAIN-SUFFIX,finclip.com
   - DOMAIN-SUFFIX,finderweb.net
   - DOMAIN-SUFFIX,findhro.com
-  - DOMAIN-SUFFIX,findic.com
-  - DOMAIN-SUFFIX,findic.kr
-  - DOMAIN-SUFFIX,findic.tw
-  - DOMAIN-SUFFIX,findic.us
   - DOMAIN-SUFFIX,findlawimg.com
   - DOMAIN-SUFFIX,findlinked.com
   - DOMAIN-SUFFIX,findmyfun.xyz
@@ -37846,7 +37817,6 @@ payload:
   - DOMAIN-SUFFIX,fpdisplay.com
   - DOMAIN-SUFFIX,fpdvision.com
   - DOMAIN-SUFFIX,fpe-china.com
-  - DOMAIN-SUFFIX,fpg.com.tw
   - DOMAIN-SUFFIX,fpga-china.com
   - DOMAIN-SUFFIX,fpgabbs.com
   - DOMAIN-SUFFIX,fpgaw.com
@@ -46918,7 +46888,6 @@ payload:
   - DOMAIN-SUFFIX,hexmeet.com
   - DOMAIN-SUFFIX,hexsen.com
   - DOMAIN-SUFFIX,hextower.com
-  - DOMAIN-SUFFIX,hexun.com.tw
   - DOMAIN-SUFFIX,hexuu.com
   - DOMAIN-SUFFIX,heyang.cc
   - DOMAIN-SUFFIX,heyang365.com
@@ -55090,8 +55059,6 @@ payload:
   - DOMAIN-SUFFIX,jielongdaquan.com
   - DOMAIN-SUFFIX,jielongguanjia.com
   - DOMAIN-SUFFIX,jiemaiyang.com
-  - DOMAIN-SUFFIX,jiemeng.cc
-  - DOMAIN-SUFFIX,jiemeng.tw
   - DOMAIN-SUFFIX,jiemengjia.com
   - DOMAIN-SUFFIX,jiement.com
   - DOMAIN-SUFFIX,jiemin.com
@@ -59234,7 +59201,6 @@ payload:
   - DOMAIN-SUFFIX,kingcms.com
   - DOMAIN-SUFFIX,kingdaychina.com
   - DOMAIN-SUFFIX,kingdee-soft.com
-  - DOMAIN-SUFFIX,kingdee.com.tw
   - DOMAIN-SUFFIX,kingdee.org
   - DOMAIN-SUFFIX,kingdeestar.com
   - DOMAIN-SUFFIX,kingdeeyun.com
@@ -59826,7 +59792,6 @@ payload:
   - DOMAIN-SUFFIX,ks5.uno
   - DOMAIN-SUFFIX,ks51.com
   - DOMAIN-SUFFIX,ks5u.com
-  - DOMAIN-SUFFIX,ksair.com.tw
   - DOMAIN-SUFFIX,ksbao.com
   - DOMAIN-SUFFIX,ksbbs.com
   - DOMAIN-SUFFIX,ksbm.com
@@ -63975,7 +63940,6 @@ payload:
   - DOMAIN-SUFFIX,lvluowang.com
   - DOMAIN-SUFFIX,lvlvlvyou.com
   - DOMAIN-SUFFIX,lvmae.com
-  - DOMAIN-SUFFIX,lvmall.com.tw
   - DOMAIN-SUFFIX,lvmenglvye.com
   - DOMAIN-SUFFIX,lvmifo.com
   - DOMAIN-SUFFIX,lvmushan.com
@@ -64010,7 +63974,6 @@ payload:
   - DOMAIN-SUFFIX,lvxiaoer.net
   - DOMAIN-SUFFIX,lvxing.net
   - DOMAIN-SUFFIX,lvxunlaw.com
-  - DOMAIN-SUFFIX,lvyahoo.com.tw
   - DOMAIN-SUFFIX,lvye.com
   - DOMAIN-SUFFIX,lvye.org
   - DOMAIN-SUFFIX,lvyestudy.com
@@ -66082,7 +66045,6 @@ payload:
   - DOMAIN-SUFFIX,mgnav.com
   - DOMAIN-SUFFIX,mgobe-webattle.com
   - DOMAIN-SUFFIX,mgongkong.com
-  - DOMAIN-SUFFIX,mgplay.com.tw
   - DOMAIN-SUFFIX,mgsdk.com
   - DOMAIN-SUFFIX,mgse.info
   - DOMAIN-SUFFIX,mgskfjfod25.com
@@ -67091,7 +67053,6 @@ payload:
   - DOMAIN-SUFFIX,moefactory.com
   - DOMAIN-SUFFIX,moefantasy.com
   - DOMAIN-SUFFIX,moefou.org
-  - DOMAIN-SUFFIX,moegirl.tw
   - DOMAIN-SUFFIX,moehot.com
   - DOMAIN-SUFFIX,moehu.org
   - DOMAIN-SUFFIX,moehui.com
@@ -67618,7 +67579,6 @@ payload:
   - DOMAIN-SUFFIX,mtitest.com
   - DOMAIN-SUFFIX,mtizt.com
   - DOMAIN-SUFFIX,mtjiangsu.com
-  - DOMAIN-SUFFIX,mtk.com.tw
   - DOMAIN-SUFFIX,mtk114.com
   - DOMAIN-SUFFIX,mtkdy.com
   - DOMAIN-SUFFIX,mtketang.com
@@ -72345,7 +72305,6 @@ payload:
   - DOMAIN-SUFFIX,pass7.cc
   - DOMAIN-SUFFIX,passer-by.com
   - DOMAIN-SUFFIX,passfab.com
-  - DOMAIN-SUFFIX,passfab.tw
   - DOMAIN-SUFFIX,passion120.com
   - DOMAIN-SUFFIX,passiongroupltd.com
   - DOMAIN-SUFFIX,passip.xyz
@@ -75041,7 +75000,6 @@ payload:
   - DOMAIN-SUFFIX,qingjiaocloud.com
   - DOMAIN-SUFFIX,qingju.com
   - DOMAIN-SUFFIX,qingkai.net
-  - DOMAIN-SUFFIX,qingkan.tw
   - DOMAIN-SUFFIX,qingkaoyan.com
   - DOMAIN-SUFFIX,qingkeji.com
   - DOMAIN-SUFFIX,qingkongfy.xyz
@@ -75975,7 +75933,6 @@ payload:
   - DOMAIN-SUFFIX,quegame.com
   - DOMAIN-SUFFIX,quegui.run
   - DOMAIN-SUFFIX,quehu.com
-  - DOMAIN-SUFFIX,queji.tw
   - DOMAIN-SUFFIX,quenergysemi.com
   - DOMAIN-SUFFIX,queniuaa.com
   - DOMAIN-SUFFIX,queniuab.com
@@ -76777,7 +76734,6 @@ payload:
   - DOMAIN-SUFFIX,rantu.com
   - DOMAIN-SUFFIX,ranwen.net
   - DOMAIN-SUFFIX,ranwen.org
-  - DOMAIN-SUFFIX,ranwen.tw
   - DOMAIN-SUFFIX,ranwena.com
   - DOMAIN-SUFFIX,ranxi.net
   - DOMAIN-SUFFIX,ranyangrent.com
@@ -77778,7 +77734,6 @@ payload:
   - DOMAIN-SUFFIX,roushidongwu.com
   - DOMAIN-SUFFIX,rousin.com
   - DOMAIN-SUFFIX,route78asia.com
-  - DOMAIN-SUFFIX,router.tw
   - DOMAIN-SUFFIX,routerclub.com
   - DOMAIN-SUFFIX,routeryun.com
   - DOMAIN-SUFFIX,routuan.com
@@ -83591,7 +83546,6 @@ payload:
   - DOMAIN-SUFFIX,socialbaseusercontent.com
   - DOMAIN-SUFFIX,socialbeta.com
   - DOMAIN-SUFFIX,socialjia.com
-  - DOMAIN-SUFFIX,socket.tw
   - DOMAIN-SUFFIX,socolar.com
   - DOMAIN-SUFFIX,socomic.com
   - DOMAIN-SUFFIX,socool-tech.com
@@ -86844,7 +86798,6 @@ payload:
   - DOMAIN-SUFFIX,taishanyy.com
   - DOMAIN-SUFFIX,taisuyun.com
   - DOMAIN-SUFFIX,taitonglj.com
-  - DOMAIN-SUFFIX,taiwandao.tw
   - DOMAIN-SUFFIX,taiwanwii.com
   - DOMAIN-SUFFIX,taiweiholding.com
   - DOMAIN-SUFFIX,taiwoagri.com
